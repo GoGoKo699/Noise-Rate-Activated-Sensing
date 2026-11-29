@@ -109,6 +109,6 @@ The checks cover algebra, complete likelihoods, timing laws, risk-bound ingredie
 
 ## Purpose and contact
 
-The project is currently under collaboration. For questions, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
+For questions, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
 
 [LLM reading guide](llms.txt) · [Agent instructions](AGENTS.md) · [MIT license](LICENSE)
